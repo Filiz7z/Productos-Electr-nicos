@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario Tecnológico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <img src="productos.jpg" alt="Banner del sistema">
+    <div class="overlay">
+        <h1>Sistema de Inventario Tecnológico</h1>
+    </div>
+</header>
+
+    <main>
+
+        <section class="contenedor">
+
+            <h2>Registro de Productos</h2>
+
+            <form id="formulario">
+
+                <input type="text" id="codigo" placeholder="Código del producto">
+
+                <input type="text" id="nombre" placeholder="Nombre del producto">
+
+                <input type="text" id="categoria" placeholder="Categoría">
+
+                <input type="number" id="precio" placeholder="Precio">
+
+                <input type="number" id="cantidad" placeholder="Cantidad disponible">
+
+                <div class="botones">
+                    <button type="button" onclick="guardarProducto()">Guardar</button>
+                    <button type="button" onclick="limpiarFormulario()">Limpiar</button>
+                    <button type="button" onclick="buscarProducto()">Buscar</button>
+                </div>
+
+            </form>
+
+            <h2>Productos Registrados</h2>
+
+            <table>
+                <thead>
+    <tr>
+        <th>Código</th>
+        <th>Nombre</th>
+        <th>Categoría</th>
+        <th>Precio</th>
+        <th>Cantidad</th>
+        <th>Acciones</th>
+    </tr>
+</thead>
+
+                <tbody id="tablaProductos">
+
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Práctica de Ejecución - Desarrollo de Aplicaciones Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
